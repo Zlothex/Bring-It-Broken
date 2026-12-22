@@ -22,6 +22,9 @@
 - **Watch out for fakes.** Cheap parts are tempting. Read the label twice.
 - **Open branches.** Send a trained apprentice to the seaside or the campus.
 - **Between customers.** You have 30 seconds to wipe the bench or finish a waiting device.
+- **Reviews.** Every customer leaves stars and a comment. Good ratings bring more customers.
+- **Warranty.** A sloppy repair comes back two days later.
+- **Know your customer.** Some are stingy, some are in a rush, and some pay with fake money.
 - **Close up at night.** Nobody comes after 20:00. Finish what is promised for tomorrow, then end the day.
 - **Mind your screws.** Put every screw back yourself. Lose one and you pay for it.
 - **Haggle.** More than 30 customers walk in, each with a story of their own.
