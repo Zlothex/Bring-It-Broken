@@ -1,0 +1,50 @@
+<p align="center">
+  <a href="https://zlothex.github.io/Bring-It-Broken/"><img src="cover.jpg" alt="Bring It Broken: a small repair shop on a snowy evening" width="100%"></a>
+</p>
+
+<h1 align="center">Bring It Broken</h1>
+
+<p align="center">
+  Run a tiny 3D repair shop. Unscrew, clean and solder broken gadgets, haggle with customers and grow your business.
+</p>
+
+<h3 align="center"><a href="https://zlothex.github.io/Bring-It-Broken/">▶ Play free in your browser</a></h3>
+
+<p align="center">Phone, tablet and computer · English, German and Turkish · No sign-up</p>
+
+![Gameplay: a customer, removing screws, replacing a battery and the share card](screenshots.jpg)
+
+## What you do
+
+- **Repair by hand.** Turn the device, undo the screws, or heat the glued back and lift it with a suction cup, pull the faulty part, solder the new one and press Power on.
+- **Mystery boxes.** Some devices arrive by mail with nothing but a cryptic note.
+- **Answer the phone.** Promise a date, then keep your word.
+- **Watch out for fakes.** Cheap parts are tempting. Read the label twice.
+- **Open branches.** Send a trained apprentice to the seaside or the campus.
+- **Between customers.** You have 30 seconds to wipe the bench or finish a waiting device.
+- **Close up at night.** Nobody comes after 20:00. Finish what is promised for tomorrow, then end the day.
+- **Mind your screws.** Put every screw back yourself. Lose one and you pay for it.
+- **Haggle.** More than 30 customers walk in, each with a story of their own.
+- **Train your apprentices.** Teach Mert and Defne lesson by lesson. The shop can only grow once they are trained.
+- **Make it yours.** Pick the colours of the shopfront, sign, walls, bench and mat.
+- **Grow the shop.** Order parts, sell second-hand devices and expand twice.
+- **Save the shop.** The building changes hands on day 30. The neighbours, and one unfinished radio, may help.
+- **Collect.** Restore a valve radio, a typewriter, a boombox and a rotary phone.
+- **Adopt the shop cat.** Pet it to calm customers, and watch your screws.
+- **Look under the cover.** Some devices hide a photo, a letter or a ring. Give it back or keep it?
+- **Speed mode.** How many repairs can you finish in 3 minutes?
+- **Come back daily.** Every day brings a new job, and streaks raise the reward.
+
+## Install on your phone
+
+Open the game and tap **Install on phone** in the menu. Your progress is saved on your device, and Settings gives you a code to move it to another one.
+
+## Credits
+
+Made by **Qulvaris Studios**
+
+Built with [Three.js](https://threejs.org) (MIT) and [fflate](https://github.com/101arrowz/fflate) (MIT). Characters are based on the [MakeHuman](http://www.makehumancommunity.org) base mesh (CC0). Intro fonts: Orbitron and Share Tech Mono (SIL OFL).
+
+All device brands in the game are made up.
+
+&copy; Qulvaris Studios. All rights reserved.
