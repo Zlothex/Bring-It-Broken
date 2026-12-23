@@ -52,6 +52,9 @@
 - **Wake up in 1985.** Some mornings you repair radios and typewriters next to the old master.
 - **Hand over the shop.** Leave it to your apprentice and start again with a legacy.
 - **Silly money.** Notes from the Central Bank of Qulvaris, each with its own funny animal.
+- **Build gaming PCs.** Pick parts for a budget, assemble them, bend liquid cooling tubes and run a speed test.
+- **Faults you can see.** Blurry camera, a battery that dies on the charger, a chip that overheats and crashes.
+- **Neighbourhood life.** Night emergencies, phone help, auctions, a tournament, storms by torchlight and a cat you can train.
 - **Fly the drone.** Fix it, then steer it through the rings around the shop.
 - **Repair inside the car.** Pull the screen or the cassette player out of the dashboard and put it back with the music on.
 - **Neon signs.** Find the dead letter, cut the power, swap the tube and pick the right gas.
