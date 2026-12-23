@@ -47,6 +47,11 @@
 - **Microscope work.** Spread flux, lift a dead chip, place 25 solder balls and seat the new one.
 - **Practice first.** Try each new job with free parts and no clock.
 - **A living day.** The clock runs, customers drop in when they like and the sky slowly turns to night.
+- **Read faces.** Sweat, shifty eyes or glances at the door tell you who is hiding something.
+- **Master streak.** Clean repairs in a row make your hands faster.
+- **Wake up in 1985.** Some mornings you repair radios and typewriters next to the old master.
+- **Hand over the shop.** Leave it to your apprentice and start again with a legacy.
+- **Silly money.** Notes from the Central Bank of Qulvaris, each with its own funny animal.
 - **Fly the drone.** Fix it, then steer it through the rings around the shop.
 - **Repair inside the car.** Pull the screen or the cassette player out of the dashboard and put it back with the music on.
 - **Neon signs.** Find the dead letter, cut the power, swap the tube and pick the right gas.
