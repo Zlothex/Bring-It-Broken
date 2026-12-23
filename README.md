@@ -75,6 +75,8 @@
 - **Smart homes.** Find the best spot for the router, aim the camera and pair everything.
 - **Wholesale mornings.** Buy parts by the crate, spot the fake labels and haggle.
 - **Complaints.** Defend your work in front of the consumer panel. A receipt helps.
+- **Out in the neighbourhood.** Go magnet fishing from the pier, run the mixing desk at the street concert, climb a ladder at night to fix a street lamp, and race your tuned car on track day.
+- **A shop dog.** Adopt a stray. It sleeps by the counter, greets customers and chases burglars.
 - **Sell your own PCs.** Build a gaming PC, write the price tag and put it in the window. Part prices move every day: watch the market, or get called a scammer.
 - **Pick up the card terminal.** The till stands on the counter. Hand over the terminal, tear off the receipt.
 - **3D neighbourhood map.** Drive to home visits, with street lights at night.
