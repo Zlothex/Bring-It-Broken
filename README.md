@@ -36,6 +36,10 @@
 - **Regulars, streamers and secret inspectors.** Good work brings people back with new stories.
 - **Shop on the bench tablet.** Used parts, cheap imports or originals. Match the part to the customer's budget.
 - **Run the till.** Write the receipt, count the change and pay your taxes. Skip the receipt and an officer may drop by.
+- **Fly the drone.** Fix it, then steer it through the rings around the shop.
+- **Repair inside the car.** Pull the screen or the cassette player out of the dashboard and put it back with the music on.
+- **Neon signs.** Find the dead letter, cut the power, swap the tube and pick the right gas.
+- **The mystery phone.** Five faults, five clues, and someone waiting at the end.
 - **Creative mode.** Look at every device and vehicle, change the colour, and pull them apart layer by layer.
 - **Bikes and scooters on the floor.** Patch a tyre, seat a chain, tune a brake.
 - **Hands-on till.** Type the job, hand over the card reader, tear off the receipt. Prices show in ₺, $ or €.
