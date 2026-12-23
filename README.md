@@ -65,6 +65,10 @@
 - **Stolen parts.** Some customers come from a shady repairer. Take photos and get him closed.
 - **Walk freely.** Stroll around the shop with your thumb, or look around from your bench.
 - **Design your logo.** It shows on your sign, receipts and the bags customers carry home.
+- **Open an internet café.** Put your PCs on the desks, set the hourly price, serve tea and unfreeze screens.
+- **Tune your car.** Colour, rims, neon, spoiler, stripes and tinted glass.
+- **Deliver by drone.** Fly parcels over the neighbourhood through wind and seagulls.
+- **New Year's Eve.** The whole street counts down with you, and you light the fireworks.
 - **Sell your own PCs.** Build a gaming PC, write the price tag and put it in the window. Part prices move every day: watch the market, or get called a scammer.
 - **Pick up the card terminal.** The till stands on the counter. Hand over the terminal, tear off the receipt.
 - **3D neighbourhood map.** Drive to home visits, with street lights at night.
