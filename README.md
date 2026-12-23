@@ -63,6 +63,9 @@
 - **Bikes and scooters on the floor.** Patch a tyre, seat a chain, tune a brake.
 - **Hands-on till.** Type the job, hand over the card reader, tear off the receipt. Prices show in ₺, $ or €.
 - **Stolen parts.** Some customers come from a shady repairer. Take photos and get him closed.
+- **Sell your own PCs.** Build a gaming PC, write the price tag and put it in the window. Part prices move every day: watch the market, or get called a scammer.
+- **Pick up the card terminal.** The till stands on the counter. Hand over the terminal, tear off the receipt.
+- **3D neighbourhood map.** Drive to home visits, with street lights at night.
 - **Folding phones and smart glasses.** Swap a worn hinge, then watch the phone fold shut and open again.
 - **Move your save.** Type a 4-digit code on the other device.
 - **Invoice book.** Every customer, repair and payment is kept, with a photo.
@@ -73,7 +76,7 @@
 - **Answer the phone.** Promise a date, then keep your word.
 - **Watch out for fakes.** Cheap parts are tempting. Read the label twice.
 - **Open branches.** Send a trained apprentice to the seaside or the campus.
-- **Between customers.** You have 30 seconds to wipe the bench or finish a waiting device.
+- **Between customers.** Wipe the bench, walk around the shop or finish a waiting device.
 - **Reviews.** Every customer leaves stars and a comment. Good ratings bring more customers.
 - **Warranty.** A sloppy repair comes back two days later.
 - **Know your customer.** Some are stingy, some are in a rush, and some pay with fake money.
