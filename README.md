@@ -69,6 +69,12 @@
 - **Tune your car.** Colour, rims, neon, spoiler, stripes and tinted glass.
 - **Deliver by drone.** Fly parcels over the neighbourhood through wind and seagulls.
 - **New Year's Eve.** The whole street counts down with you, and you light the fireworks.
+- **Burglar night.** Photograph the thief through the security camera, then pick him out of a line-up.
+- **Save the screen.** Heat the phone, pull a wire under the cracked glass and fit a new one.
+- **Find it by ear.** Move a stethoscope over the closed cover until the bad part gives itself away.
+- **Smart homes.** Find the best spot for the router, aim the camera and pair everything.
+- **Wholesale mornings.** Buy parts by the crate, spot the fake labels and haggle.
+- **Complaints.** Defend your work in front of the consumer panel. A receipt helps.
 - **Sell your own PCs.** Build a gaming PC, write the price tag and put it in the window. Part prices move every day: watch the market, or get called a scammer.
 - **Pick up the card terminal.** The till stands on the counter. Hand over the terminal, tear off the receipt.
 - **3D neighbourhood map.** Drive to home visits, with street lights at night.
