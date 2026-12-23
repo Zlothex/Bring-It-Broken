@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://zlothex.github.io/Bring-It-Broken/"><img src="cover.jpg" alt="Bring It Broken: a small repair shop on a snowy evening" width="100%"></a>
+  <a href="https://zlothex.github.io/Bring-It-Broken/"><img src="https://raw.githubusercontent.com/Zlothex/Bring-It-Broken/main/images/shop.jpg" alt="Bring It Broken: the start screen in front of the repair shop" width="100%"></a>
 </p>
 
 <h1 align="center">Bring It Broken</h1>
@@ -12,11 +12,23 @@
 
 <p align="center">Phone, tablet and computer · English, German and Turkish · No sign-up</p>
 
-![Gameplay: a customer, removing screws, replacing a battery and the share card](screenshots.jpg)
+## Screenshots
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Zlothex/Bring-It-Broken/main/images/customer.jpg" alt="A customer offers $220 for a phone repair" width="49%">
+  <img src="https://raw.githubusercontent.com/Zlothex/Bring-It-Broken/main/images/repair.jpg" alt="An opened phone with its cameras, chip and battery" width="49%">
+  <img src="https://raw.githubusercontent.com/Zlothex/Bring-It-Broken/main/images/walk.jpg" alt="Walking around the shop while passers-by look at the window" width="100%">
+  <img src="https://raw.githubusercontent.com/Zlothex/Bring-It-Broken/main/images/cats.jpg" alt="The seven possible shop cats" width="100%">
+</p>
 
 ## What you do
 
 - **Repair by hand.** Turn the device, undo the screws, or heat the glued back and lift it with a suction cup, pull the faulty part, solder the new one and press Power on.
+- **Every brand is different inside.** A three-camera phone really has three cameras under the cover.
+- **Water damage.** Dry it, brush off the corrosion or run a bubble bath before you power it on.
+- **Better tools.** Upgrade the heat gun and buy a lit magnifier to find hairline faults.
+- **Rescue photos.** Piece together the pictures from a broken phone.
+- **Walk around.** Leave the bench between customers and tidy up the shop.
 - **Mystery boxes.** Some devices arrive by mail with nothing but a cryptic note.
 - **Answer the phone.** Promise a date, then keep your word.
 - **Watch out for fakes.** Cheap parts are tempting. Read the label twice.
@@ -33,7 +45,7 @@
 - **Grow the shop.** Order parts, sell second-hand devices and expand twice.
 - **Save the shop.** The building changes hands on day 30. The neighbours, and one unfinished radio, may help.
 - **Collect.** Restore a valve radio, a typewriter, a boombox and a rotary phone.
-- **Adopt the shop cat.** Pet it to calm customers, and watch your screws.
+- **Adopt the shop cat.** It arrives in one of seven colours and wanders around. Pet it to calm customers, and watch your screws.
 - **Look under the cover.** Some devices hide a photo, a letter or a ring. Give it back or keep it?
 - **Speed mode.** How many repairs can you finish in 3 minutes?
 - **Come back daily.** Every day brings a new job, and streaks raise the reward.
