@@ -29,6 +29,11 @@
 - **Better tools.** Upgrade the heat gun and buy a lit magnifier to find hairline faults.
 - **Rescue photos.** Piece together the pictures from a broken phone.
 - **Walk around.** Leave the bench between customers and tidy up the shop.
+- **Software jobs.** Back up, wipe and reinstall a device, or squash the viruses crawling over its screen.
+- **Every device has its own parts.** A watch battery will never fit a phone.
+- **Create your character.** Pick hair, beard, clothes and colours, then sweep and tidy the shop yourself.
+- **Go home at night.** Lock up, catch a taxi or walk, and open again the next morning.
+- **Regulars, streamers and secret inspectors.** Good work brings people back with new stories.
 - **Mystery boxes.** Some devices arrive by mail with nothing but a cryptic note.
 - **Answer the phone.** Promise a date, then keep your word.
 - **Watch out for fakes.** Cheap parts are tempting. Read the label twice.
