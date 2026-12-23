@@ -34,6 +34,9 @@
 - **Create your character.** Pick hair, beard, clothes and colours, then sweep and tidy the shop yourself.
 - **Go home at night.** Lock up, catch a taxi or walk, and open again the next morning.
 - **Regulars, streamers and secret inspectors.** Good work brings people back with new stories.
+- **Shop on the bench tablet.** Used parts, cheap imports or originals. Match the part to the customer's budget.
+- **Run the till.** Write the receipt, count the change and pay your taxes. Skip the receipt and an officer may drop by.
+- **Buy the shop.** Once it is yours, you only pay tax and electricity.
 - **Mystery boxes.** Some devices arrive by mail with nothing but a cryptic note.
 - **Answer the phone.** Promise a date, then keep your word.
 - **Watch out for fakes.** Cheap parts are tempting. Read the label twice.
