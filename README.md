@@ -36,6 +36,13 @@
 - **Regulars, streamers and secret inspectors.** Good work brings people back with new stories.
 - **Shop on the bench tablet.** Used parts, cheap imports or originals. Match the part to the customer's budget.
 - **Run the till.** Write the receipt, count the change and pay your taxes. Skip the receipt and an officer may drop by.
+- **Level up.** Every repair earns points. New devices and jobs unlock one by one, from phones to smart glasses.
+- **40 badges and a report card.** See your fastest repair and best day, and fill the board on the wall.
+- **Pick your pace.** Relaxed, normal or true master.
+- **A rival across the street.** Hand out flyers, run a sale and make them close.
+- **Waiting numbers.** On busy days three customers come at once.
+- **Real calendar.** The shop is decorated for New Year, holidays, Halloween and Valentine's Day.
+- **Plays offline.** Open it once, then play without internet.
 - **Fly the drone.** Fix it, then steer it through the rings around the shop.
 - **Repair inside the car.** Pull the screen or the cassette player out of the dashboard and put it back with the music on.
 - **Neon signs.** Find the dead letter, cut the power, swap the tube and pick the right gas.
