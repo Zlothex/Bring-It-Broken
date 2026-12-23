@@ -36,6 +36,10 @@
 - **Regulars, streamers and secret inspectors.** Good work brings people back with new stories.
 - **Shop on the bench tablet.** Used parts, cheap imports or originals. Match the part to the customer's budget.
 - **Run the till.** Write the receipt, count the change and pay your taxes. Skip the receipt and an officer may drop by.
+- **Creative mode.** Look at every device and vehicle, change the colour, and pull them apart layer by layer.
+- **Bikes and scooters on the floor.** Patch a tyre, seat a chain, tune a brake.
+- **Hands-on till.** Type the job, hand over the card reader, tear off the receipt. Prices show in ₺, $ or €.
+- **Stolen parts.** Some customers come from a shady repairer. Take photos and get him closed.
 - **Folding phones and smart glasses.** Swap a worn hinge, then watch the phone fold shut and open again.
 - **Move your save.** Type a 4-digit code on the other device.
 - **Invoice book.** Every customer, repair and payment is kept, with a photo.
