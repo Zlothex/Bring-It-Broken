@@ -63,6 +63,8 @@
 - **Bikes and scooters on the floor.** Patch a tyre, seat a chain, tune a brake.
 - **Hands-on till.** Type the job, hand over the card reader, tear off the receipt. Prices show in ₺, $ or €.
 - **Stolen parts.** Some customers come from a shady repairer. Take photos and get him closed.
+- **Walk freely.** Stroll around the shop with your thumb, or look around from your bench.
+- **Design your logo.** It shows on your sign, receipts and the bags customers carry home.
 - **Sell your own PCs.** Build a gaming PC, write the price tag and put it in the window. Part prices move every day: watch the market, or get called a scammer.
 - **Pick up the card terminal.** The till stands on the counter. Hand over the terminal, tear off the receipt.
 - **3D neighbourhood map.** Drive to home visits, with street lights at night.
