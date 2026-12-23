@@ -43,6 +43,10 @@
 - **Waiting numbers.** On busy days three customers come at once.
 - **Real calendar.** The shop is decorated for New Year, holidays, Halloween and Valentine's Day.
 - **Plays offline.** Open it once, then play without internet.
+- **Home visits.** Open the neighbourhood map and go yourself, send your apprentice or pay a courier.
+- **Microscope work.** Spread flux, lift a dead chip, place 25 solder balls and seat the new one.
+- **Practice first.** Try each new job with free parts and no clock.
+- **A living day.** The clock runs, customers drop in when they like and the sky slowly turns to night.
 - **Fly the drone.** Fix it, then steer it through the rings around the shop.
 - **Repair inside the car.** Pull the screen or the cassette player out of the dashboard and put it back with the music on.
 - **Neon signs.** Find the dead letter, cut the power, swap the tube and pick the right gas.
