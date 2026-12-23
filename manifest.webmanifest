@@ -7,8 +7,8 @@
  "scope": "./",
  "display": "fullscreen",
  "orientation": "landscape",
- "background_color": "#14100d",
- "theme_color": "#14100d",
+ "background_color": "#000000",
+ "theme_color": "#000000",
  "icons": [
   {
    "src": "icon-192.png",
@@ -26,5 +26,10 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "id": "./"
 }
