@@ -79,6 +79,7 @@
 - **Make it yours.** Arrange the shop from above, paint walls and floor, set up a waiting corner with tea and an aquarium, and furnish the flat upstairs.
 - **Four seasons and bad days.** The street changes with the seasons. Some mornings the shop is flooded or hackers lock your screens.
 - **Real hands, close-up repairs.** Walk around with a real body, grip the broom with your fingers, and zoom right into a tiny charging port. You can cheat with super glue, but that customer will be back, and angry.
+- **Play with a controller.** Xbox, PlayStation and most other gamepads work for the whole game. The right buttons show up on screen.
 - **Out in the neighbourhood.** Go magnet fishing from the pier, run the mixing desk at the street concert, climb a ladder at night to fix a street lamp, and race your tuned car on track day.
 - **A shop dog.** Adopt a stray. It sleeps by the counter, greets customers and chases burglars.
 - **Sell your own PCs.** Build a gaming PC, write the price tag and put it in the window. Part prices move every day: watch the market, or get called a scammer.
