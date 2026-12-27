@@ -54,18 +54,19 @@
 - **Silly money.** Notes from the Central Bank of Qulvaris, each with its own funny animal.
 - **Build gaming PCs.** Pick parts for a budget, assemble them, bend liquid cooling tubes and run a speed test.
 - **Faults you can see.** Blurry camera, a battery that dies on the charger, a chip that overheats and crashes.
-- **Neighbourhood life.** Night emergencies, phone help, auctions, a tournament, storms by torchlight and a cat you can train.
+- **Neighbourhood life.** Night emergencies, phone help, auctions, storms by torchlight and a cat you can train.
 - **Fly the drone.** Fix it, then steer it through the rings around the shop.
 - **Repair inside the car.** Pull the screen or the cassette player out of the dashboard and put it back with the music on.
 - **Neon signs.** Find the dead letter, cut the power, swap the tube and pick the right gas.
 - **The mystery phone.** Five faults, five clues, and someone waiting at the end.
 - **Creative mode.** Look at every device and vehicle, change the colour, and pull them apart layer by layer.
-- **Bikes and scooters on the floor.** Patch a tyre, seat a chain, tune a brake.
+- **Scooters on the floor.** Four brands to fix. Some riders want the speed limiter off, and the police may notice.
 - **Hands-on till.** Type the job, hand over the card reader, tear off the receipt. Prices show in ₺, $ or €.
 - **Stolen parts.** Some customers come from a shady repairer. Take photos and get him closed.
 - **Walk freely.** Stroll around the shop with your thumb, or look around from your bench.
 - **Design your logo.** It shows on your sign, receipts and the bags customers carry home.
-- **Open an internet café.** Put your PCs on the desks, set the hourly price, serve tea and unfreeze screens.
+- **Old, new and fake models.** From a brick phone to the latest foldable. Rare parts take a hunt, knock-offs may die in your hands.
+- **Your story.** Learn from Master Yashar as a child and inherit his shop. Rise from apprentice to Grand Master in 30 levels, with a certificate on the wall.
 - **Tune your car.** Colour, rims, neon, spoiler, stripes and tinted glass.
 - **Deliver by drone.** Fly parcels over the neighbourhood through wind and seagulls.
 - **New Year's Eve.** The whole street counts down with you, and you light the fireworks.
